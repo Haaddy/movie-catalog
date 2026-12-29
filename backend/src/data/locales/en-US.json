@@ -1,0 +1,48 @@
+{
+    "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Science Fiction",
+        "Thriller",
+        "Western"
+    ],
+    "titleTemplates": [
+        "The {adjective} {noun}",
+        "{adjective} {noun}",
+        "Return to the {noun}"
+    ],
+    "titleAdjectives": [
+        "Silent",
+        "Broken",
+        "Last",
+        "Hidden",
+        "Burning",
+        "Lost",
+        "Dark",
+        "Final"
+    ],
+    "titleNouns": [
+        "Horizon",
+        "Signal",
+        "Harbor",
+        "Night",
+        "Journey",
+        "Echo",
+        "River",
+        "Secret"
+    ],
+    "reviewTemplates": [
+        "A gripping {genre} film that keeps you watching until the end.",
+        "Fans of {genre} should definitely give this movie a chance.",
+        "Strong performances and a memorable story.",
+        "I expected more from this {genre} movie, but it is still worth watching.",
+        "The plot moves slowly, yet the atmosphere makes up for it."
+    ]
+}

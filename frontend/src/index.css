@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        min-height: 100vh;
+        background-color: var(--color-zinc-950);
+        color: var(--color-zinc-300);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+        margin: 0;
+        -webkit-appearance: none;
+    }
+
+    input[type="number"] {
+        -moz-appearance: textfield;
+        appearance: textfield;
+    }
+}

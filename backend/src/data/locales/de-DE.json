@@ -1,0 +1,48 @@
+{
+    "genres": [
+        "Action",
+        "Abenteuer",
+        "Komödie",
+        "Krimi",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romanze",
+        "Science-Fiction",
+        "Thriller",
+        "Western"
+    ],
+    "titleTemplates": [
+        "Der {adjective} {noun}",
+        "{adjective} {noun}",
+        "Die Rückkehr zum {noun}"
+    ],
+    "titleAdjectives": [
+        "Stille",
+        "Verlorene",
+        "Letzte",
+        "Dunkle",
+        "Brennende",
+        "Geheime",
+        "Kalte",
+        "Alte"
+    ],
+    "titleNouns": [
+        "Horizont",
+        "Signal",
+        "Hafen",
+        "Nacht",
+        "Reise",
+        "Echo",
+        "Fluss",
+        "Geheimnis"
+    ],
+    "reviewTemplates": [
+        "Ein spannender {genre}-Film, der bis zum Ende fesselt.",
+        "Fans von {genre} sollten diesem Film unbedingt eine Chance geben.",
+        "Starke schauspielerische Leistungen und eine einprägsame Geschichte.",
+        "Ich hatte mehr von diesem {genre}-Film erwartet, aber sehenswert ist er trotzdem.",
+        "Die Handlung ist ruhig, aber die Atmosphäre macht das wett."
+    ]
+}
