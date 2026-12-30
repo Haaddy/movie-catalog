@@ -1,6 +1,7 @@
 import { generateMovie } from './movie.js'
 import { generateLikeCount } from './likes.js'
 import { generateReviews } from './reviews.js'
+import { generateTrailer } from './trailer.js'
 
 const DEFAULT_PAGE = 1
 const DEFAULT_PAGE_SIZE = 10
@@ -11,7 +12,8 @@ export function generateMovieRecord({ seed, region, index, likesAverage = DEFAUL
     return {
         ...movie,
         likes: generateLikeCount({ seed, region, index, likesAverage }),
-        reviews: generateReviews({ seed, region, index, reviewsAverage, movie })
+        reviews: generateReviews({ seed, region, index, reviewsAverage, movie }),
+        trailer: generateTrailer({ seed, region, index, movie })
     }
 }
 

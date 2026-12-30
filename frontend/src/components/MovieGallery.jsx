@@ -28,15 +28,15 @@ function MovieGallery({
 
     if (status === 'loading') {
         return (
-            <section aria-label="Movie gallery" aria-busy="true" className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <section aria-label="Movie gallery" aria-busy="true" className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {Array.from({ length: SKELETON_CARDS }, (_, index) => (
-                    <div key={index} className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900/40">
-                        <div className="aspect-[16/9] animate-pulse border-b border-zinc-800 bg-zinc-900" />
-                        <div className="flex flex-col gap-3 p-5">
-                            <div className="h-3 w-24 animate-pulse rounded bg-zinc-800" />
+                    <div key={index} className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950">
+                        <div className="aspect-[4/5] animate-pulse bg-zinc-900" />
+                        <div className="flex flex-col gap-4 border-t border-zinc-800 p-5">
+                            <div className="h-3 w-28 animate-pulse rounded bg-zinc-800" />
+                            <div className="h-6 w-3/4 animate-pulse rounded bg-zinc-800" />
                             <div className="h-4 w-full animate-pulse rounded bg-zinc-800" />
-                            <div className="h-4 w-2/3 animate-pulse rounded bg-zinc-800" />
-                            <div className="mt-3 ml-auto h-9 w-24 animate-pulse rounded-lg bg-zinc-800" />
+                            <div className="mt-1 h-10 w-full animate-pulse rounded-lg bg-zinc-800" />
                         </div>
                     </div>
                 ))}
@@ -73,7 +73,7 @@ function MovieGallery({
 
     return (
         <section aria-label="Movie gallery" className="flex flex-col gap-4">
-            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {items.map((movie) => (
                     <MovieCard
                         key={`${resetKey}:${movie.sequenceIndex}`}

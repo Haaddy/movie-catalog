@@ -44,5 +44,23 @@
         "Starke schauspielerische Leistungen und eine einprägsame Geschichte.",
         "Ich hatte mehr von diesem {genre}-Film erwartet, aber sehenswert ist er trotzdem.",
         "Die Handlung ist ruhig, aber die Atmosphäre macht das wett."
-    ]
+    ],
+    "trailer": {
+        "captions": [
+            "DIESEN HERBST",
+            "EIN {genre}-FILM DER BESONDEREN ART",
+            "MANCHE GEHEIMNISSE BLEIBEN NICHT VERBORGEN",
+            "EINE NACHT. EINE ENTSCHEIDUNG.",
+            "EINE GESCHICHTE FÜR DIE EWIGKEIT",
+            "KEIN WEG ZURÜCK"
+        ],
+        "credits": [
+            "EIN {genre}-FILM",
+            "MIT {actor}",
+            "BALD IM KINO",
+            "EIN FILM FÜR DIE GROSSE LEINWAND",
+            "{year} · NUR IM KINO",
+            "MANCHE GESCHICHTEN MUSS MAN FÜHLEN"
+        ]
+    }
 }

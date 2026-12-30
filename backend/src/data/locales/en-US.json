@@ -44,5 +44,23 @@
         "Strong performances and a memorable story.",
         "I expected more from this {genre} movie, but it is still worth watching.",
         "The plot moves slowly, yet the atmosphere makes up for it."
-    ]
+    ],
+    "trailer": {
+        "captions": [
+            "THIS FALL",
+            "THE {genre} EVENT OF THE YEAR",
+            "SOME SECRETS NEVER STAY BURIED",
+            "ONE NIGHT. ONE CHOICE.",
+            "A STORY FOR THE AGES",
+            "NO WAY BACK"
+        ],
+        "credits": [
+            "A {genre} FILM",
+            "STARRING {actor}",
+            "IN CINEMAS SOON",
+            "A FILM FOR THE BIG SCREEN",
+            "{year} · ONLY IN THEATRES",
+            "SOME STORIES ARE MEANT TO BE FELT"
+        ]
+    }
 }
